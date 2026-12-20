@@ -37,7 +37,7 @@
 ### 🌐 Official Interactive Portfolio Website &amp; Repository Source
 **[👉 Launch Live Website: swapnaneelnaskar.github.io ↗](https://swapnaneelnaskar.github.io/)**
 
-*Noir &amp; Crimson Cybernetic Architecture • 7-Layer Architectural Stack Explorer • Multi-Agent Swarm Rebuild Engine*  
+*Noir &amp; Crimson Cybernetic Architecture • 7-Layer Architectural Stack Explorer • Multi-Agent Swarm Rebuild Engine*
 *The complete portfolio website source code (`index.html`, `style.css`, `app.js`, `swarm/`, etc.) is published right in this repository!*
 
 </div>
@@ -56,7 +56,7 @@
 
 <p align="center">
   Hey there! I'm <b>Swapnaneel Naskar</b>, an aspiring <b>Software Engineer &amp; Full-Stack Systems Developer</b> currently pursuing a <b>B.Tech in Computer Science &amp; Engineering</b> at <b>Techno India University</b>, Kolkata.<br /><br />
-  I specialize in building intelligent web applications, client-side biometric verification portals, AI-powered cybersecurity heuristics, and core computer science algorithms. From architecting deterministic state flows to optimizing multi-vertical logistics platforms, I enjoy transforming complex engineering problems into clean, production-grade software.
+  I specialize in building intelligent web applications, explainable machine learning systems, client-side biometric verification portals, AI-powered cybersecurity heuristics, and core computer science algorithms. From architecting deterministic state flows to optimizing multi-vertical logistics platforms, I enjoy transforming complex engineering problems into clean, production-grade software.
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@
 </p>
 
 <p align="center">
-  💬 <b>Technical Focus:</b> Systems Architecture, React 19, Client-Side Biometrics, Machine Learning, Data Structures &amp; Algorithms.<br />
+  💬 <b>Technical Focus:</b> Systems Architecture, React 19, Flask, Explainable ML, Client-Side Biometrics, Data Structures &amp; Algorithms.<br />
   ⚡ <b>Engineering Philosophy:</b> <i>"Code is the bridge between imagination and reality — building software with deterministic precision and zero compromise."</i>
 </p>
 
@@ -105,6 +105,26 @@
   </td>
   <td align="center" style="padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.08);">
     <a href="https://github.com/SwapnaneelNaskar/SwapnaneelNaskar.github.io" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+    </a>
+  </td>
+</tr>
+
+<tr>
+  <td style="padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.08);">
+    <b>🎯 <a href="https://github.com/SwapnaneelNaskar/EduGuard">EduGuard</a></b><br />
+    <sub>Student Performance Prediction Platform with Multi-Model ML, TreeSHAP Explainability, 14-Day Roadmaps &amp; RBAC</sub>
+  </td>
+  <td style="padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.08);">
+    <code>Python</code> <code>Flask</code> <code>LightGBM / SHAP</code> <code>SQLite</code>
+  </td>
+  <td align="center" style="padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.08);">
+    <a href="https://eduguard-gmtp.onrender.com/" target="_blank">
+      <img src="https://img.shields.io/badge/Launch%20Live-EF4444?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" />
+    </a>
+  </td>
+  <td align="center" style="padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.08);">
+    <a href="https://github.com/SwapnaneelNaskar/EduGuard" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="Repo" />
     </a>
   </td>
@@ -222,6 +242,41 @@
     </a>
     &nbsp;
     <a href="https://github.com/SwapnaneelNaskar/SwapnaneelNaskar" target="_blank">
+      <img src="https://img.shields.io/badge/Repository-⚡%20View%20Source%20Code-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" alt="View Source Code" />
+    </a>
+  </p>
+</td>
+</tr>
+
+<tr><td height="16"></td></tr>
+
+<tr>
+<td width="100%" align="center" style="padding: 24px; border: 1px solid rgba(239,68,68,0.35); border-radius: 12px; background: #0c0709;">
+  <h3>🎯 EduGuard — Student Performance Prediction &amp; Explainable ML Platform</h3>
+  <p><i>A production-grade Flask and machine learning web application that predicts student academic outcomes (Distinction, Pass, Fail, Withdrawn) from attendance, study hours, assignments, and test marks. Benchmarks LightGBM, XGBoost, CatBoost, Random Forest, MLP, and Hist Gradient Boosting, explains predictions via TreeSHAP, builds personalized 14-day improvement roadmaps, and enforces Student, Faculty, and Admin RBAC with PBKDF2-SHA256 authentication, CSRF protection, audit logging, batch CSV scoring, and PDF/CSV reports.</i></p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+  </p>
+  <p>
+    <code>Multi-Model ML (LightGBM / XGBoost / CatBoost / RF)</code> • <code>TreeSHAP Explainability</code> • <code>14-Day Personal Roadmap</code> • <code>RBAC Auth, Batch CSV &amp; PDF Reports</code>
+  </p>
+  <br />
+  <p>
+    <a href="https://eduguard-gmtp.onrender.com/" target="_blank">
+      <img src="https://img.shields.io/badge/Live%20Web%20App-🌐%20Launch%20EduGuard-EF4444?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0a" alt="Launch EduGuard" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/SwapnaneelNaskar/EduGuard" target="_blank">
       <img src="https://img.shields.io/badge/Repository-⚡%20View%20Source%20Code-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" alt="View Source Code" />
     </a>
   </p>
@@ -377,23 +432,29 @@
 <p align="center"><b>Backend, Databases &amp; Core Stack</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=dark" width="100%" style="max-width: 340px;" alt="Backend and Databases" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,mysql,sqlite,firebase&theme=dark" width="100%" style="max-width: 410px;" alt="Backend and Databases" />
   </a>
 </p>
 
 <p align="center"><b>DevOps, Platforms &amp; Engineering Tools</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman&theme=dark" width="100%" style="max-width: 340px;" alt="Tools and Platforms" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman&theme=dark" width="100%" style="max-width: 380px;" alt="Tools and Platforms" />
   </a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Flask-0a0a0a?style=for-the-badge&logo=flask&logoColor=EF4444" alt="Flask" />
+  &nbsp;
   <img src="https://img.shields.io/badge/FastAPI-0a0a0a?style=for-the-badge&logo=fastapi&logoColor=EF4444" alt="FastAPI" />
   &nbsp;
   <img src="https://img.shields.io/badge/pandas-0a0a0a?style=for-the-badge&logo=pandas&logoColor=EF4444" alt="Pandas" />
   &nbsp;
+  <img src="https://img.shields.io/badge/NumPy-0a0a0a?style=for-the-badge&logo=numpy&logoColor=EF4444" alt="NumPy" />
+  &nbsp;
   <img src="https://img.shields.io/badge/scikit--learn-0a0a0a?style=for-the-badge&logo=scikit-learn&logoColor=EF4444" alt="Scikit-Learn" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/XGBoost-0a0a0a?style=for-the-badge&logo=xgboost&logoColor=EF4444" alt="XGBoost" />
   &nbsp;
   <img src="https://img.shields.io/badge/Seaborn-0a0a0a?style=for-the-badge&logo=python&logoColor=EF4444" alt="Seaborn" />
   &nbsp;
